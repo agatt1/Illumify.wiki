@@ -1,5 +1,5 @@
 ### **Personal data**
-Illumify has never and will never collect any personal data, browsing history etc. Webpages are modified locally. User settings are stored locally.
+Illumify has never and will never collect any personal data, browsing history etc. Webpages are modified locally.
 
 ### **Third party services**
 Illumify uses Chrome or WebExtensions Storage Sync API for storing user's settings and browser's Web Storage API (localStorage) for storing user's Developer Tools fixes.
