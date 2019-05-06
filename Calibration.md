@@ -16,7 +16,7 @@ Select a type of color blindness to correct for, and press the checkbox to enabl
 
 ![color blindness correction filter enable button](https://i.imgur.com/2VOl2Ug.png)
 
-Set the sensitivity slider to a preferred amount of correction (increase until colors in the following images are easily distinguishable). Note that the global color filter currently only adjusts the text, shapes, and SVG (Scaled Vector Graphics) images on websites.
+Set the sensitivity slider to a preferred amount of correction (increase until colors in the following images are easily distinguishable). Note that the global color filter currently only adjusts color of text, shapes, and inline SVG images (Scaled Vector Graphics) on websites.
 
 Images: [SVGs](http://www.mscs.mu.edu/~cmorley/paint.html)
 
