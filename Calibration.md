@@ -18,13 +18,7 @@ Select a type of color blindness to correct for, and press the checkbox to enabl
 
 Set the sensitivity slider to a preferred amount of correction (increase until colors in the following images are easily distinguishable). Note that the global color filter currently only adjusts the text, shapes, and SVG (Scaled Vector Graphics) images on websites.
 
-<div style="display: flex; flex-direction: row;">
-<img alt="Colored squares" src="tests/blocks.svg"/>
-<img alt="Ishihara test plate" src="https://upload.wikimedia.org/wikipedia/commons/9/98/Ishihara_2.svg"/>
-<img alt="World map" src="https://upload.wikimedia.org/wikipedia/commons/9/95/World_map_frigid.svg" width=500/>
-<img alt="Fast food" src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Junk_food_portail.svg" width=300/>
-<img alt="Air conditioning diagram" src="https://upload.wikimedia.org/wikipedia/commons/f/f2/Air_conditioning_unit-en.svg" width=325/>
-</div>
+Images: [SVGs](http://www.mscs.mu.edu/~cmorley/paint.html)
 
 # Hyperlink Color
 Set the color of clicked and unclicked hyperlinks (instead of the default blue and purple). Click on the color pickers to choose a color, then click the checkbox to enable the adjustment:
