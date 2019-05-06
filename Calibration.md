@@ -10,7 +10,7 @@ Use this page to experiment with Illumify's main website-appearance controls and
 
 
 # Color Blindness Correction Filter
-Similar to adjusting the brightness, contrast, sepia, and grayscale in the "Filter" tab of the extension, the color blindness correction filter is a full-web-page color filter to increase the contrast in colors that may be confused by color blind individuals.
+Just as the "Filter" tab of the extension adjusts the brightness, contrast, sepia, and grayscale of web pages, the color blindness correction filter is a full-web-page color filter to increase the contrast in colors that may be confusing to color blind individuals.
 
 Select a type of color blindness to correct for, and press the checkbox to enable the filter:
 
